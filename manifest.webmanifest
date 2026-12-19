@@ -1,0 +1,3 @@
+{"name":"GOAT IA Academy","short_name":"GOAT IA","description":"15 minutes par jour pour maîtriser l'IA","lang":"fr","start_url":"./index.html#today","scope":"./","display":"standalone","orientation":"portrait","background_color":"#070b1a","theme_color":"#070b1a",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+"shortcuts":[{"name":"Réviser mes cartes","url":"./index.html#cartes"},{"name":"Studio vidéo","url":"./index.html#videos"}]}
