@@ -1,0 +1,93 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.652 line:86% position:50% align:center
+Un modèle ne vaut que ses données. Voyons pourquoi.
+
+2
+00:00:05.632 --> 00:00:10.960 line:86% position:50% align:center
+Un jeu de données ressemble souvent à un tableau. Chaque ligne est un exemple.
+
+3
+00:00:11.240 --> 00:00:15.728 line:86% position:50% align:center
+Chaque colonne est une caractéristique. On dit une feature.
+
+4
+00:00:16.008 --> 00:00:20.160 line:86% position:50% align:center
+Et la colonne qu'on veut prédire, c'est l'étiquette, ou label.
+
+5
+00:00:21.140 --> 00:00:24.404 line:86% position:50% align:center
+Avant d'entraîner, on coupe les données en trois.
+
+6
+00:00:24.684 --> 00:00:28.812 line:86% position:50% align:center
+La plus grande part sert à l'entraînement : le modèle apprend dessus.
+
+7
+00:00:29.092 --> 00:00:33.124 line:86% position:50% align:center
+La validation sert à régler le modèle et à comparer des versions.
+
+8
+00:00:33.404 --> 00:00:38.828 line:86% position:50% align:center
+Et le test, jamais vu pendant l'apprentissage, donne la note finale, honnête.
+
+9
+00:00:39.808 --> 00:00:42.496 line:86% position:50% align:center
+Maintenant, le piège numéro un.
+
+10
+00:00:42.776 --> 00:00:45.872 line:86% position:50% align:center
+Un bon modèle capte la tendance générale.
+
+11
+00:00:46.152 --> 00:00:50.483 line:86% position:50% align:center
+Un modèle qui surapprend passe par tous les points, y compris le bruit.
+
+12
+00:00:50.483 --> 00:00:54.144 line:86% position:50% align:center
+Parfait à l'entraînement, mauvais sur des données nouvelles.
+
+13
+00:00:54.144 --> 00:00:57.072 line:86% position:50% align:center
+Comme un élève qui apprend les annales par cœur.
+
+14
+00:00:58.052 --> 00:01:02.588 line:86% position:50% align:center
+Enfin, retiens cette règle : garbage in, garbage out.
+
+15
+00:01:02.868 --> 00:01:04.764 line:86% position:50% align:center
+Des données fausses,
+
+16
+00:01:05.044 --> 00:01:06.916 line:86% position:50% align:center
+incomplètes,
+
+17
+00:01:07.196 --> 00:01:11.571 line:86% position:50% align:center
+ou qui oublient une partie de la population donnent un modèle biaisé.
+
+18
+00:01:11.571 --> 00:01:13.220 line:86% position:50% align:center
+Il reproduira ces défauts.
+
+19
+00:01:14.200 --> 00:01:16.072 line:86% position:50% align:center
+À retenir.
+
+20
+00:01:16.352 --> 00:01:20.384 line:86% position:50% align:center
+Les features sont les indices, l'étiquette est ce qu'on prédit.
+
+21
+00:01:20.664 --> 00:01:24.432 line:86% position:50% align:center
+On sépare toujours entraînement, validation et test.
+
+22
+00:01:24.712 --> 00:01:28.168 line:86% position:50% align:center
+Et surapprendre, c'est mémoriser sans comprendre.
+
+23
+00:01:29.148 --> 00:01:32.964 line:86% position:50% align:center
+À toi de jouer : trie les colonnes d'un vrai jeu de données.

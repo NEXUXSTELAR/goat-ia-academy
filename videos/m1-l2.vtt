@@ -1,0 +1,109 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.588 line:86% position:50% align:center
+Comment une machine peut-elle apprendre ? La réponse tient en une boucle.
+
+2
+00:00:06.568 --> 00:00:10.233 line:86% position:50% align:center
+Un modèle, c'est une fonction mathématique avec des paramètres :
+
+3
+00:00:10.233 --> 00:00:13.096 line:86% position:50% align:center
+imagine des milliers de petits boutons de réglage.
+
+4
+00:00:13.376 --> 00:00:18.848 line:86% position:50% align:center
+Au départ, ils sont réglés au hasard. Le modèle répond n'importe quoi.
+
+5
+00:00:19.128 --> 00:00:24.384 line:86% position:50% align:center
+L'entraînement va les ajuster, petit à petit, jusqu'à ce qu'il réponde juste.
+
+6
+00:00:25.364 --> 00:00:27.668 line:86% position:50% align:center
+Voici la boucle d'entraînement.
+
+7
+00:00:27.948 --> 00:00:30.276 line:86% position:50% align:center
+On donne un exemple au modèle.
+
+8
+00:00:30.556 --> 00:00:32.548 line:86% position:50% align:center
+Il fait une prédiction.
+
+9
+00:00:32.828 --> 00:00:37.580 line:86% position:50% align:center
+On mesure son erreur avec une fonction de perte : de combien s'est-il trompé ?
+
+10
+00:00:37.860 --> 00:00:42.229 line:86% position:50% align:center
+Puis on ajuste légèrement les paramètres pour réduire cette erreur.
+
+11
+00:00:42.229 --> 00:00:44.772 line:86% position:50% align:center
+Et on recommence, des millions de fois.
+
+12
+00:00:45.752 --> 00:00:48.437 line:86% position:50% align:center
+Une fois entraîné, on fige les paramètres,
+
+13
+00:00:48.437 --> 00:00:52.401 line:86% position:50% align:center
+et on utilise le modèle sur des données qu'il n'a jamais vues.
+
+14
+00:00:52.401 --> 00:00:53.552 line:86% position:50% align:center
+C'est l'inférence.
+
+15
+00:00:54.532 --> 00:00:57.532 line:86% position:50% align:center
+Il existe trois grandes façons d'apprendre.
+
+16
+00:00:57.812 --> 00:01:00.345 line:86% position:50% align:center
+Le supervisé : chaque exemple vient avec la bonne réponse. Par exemple,
+
+17
+00:01:00.345 --> 00:01:01.772 line:86% position:50% align:center
+des mails déjà marqués spam ou pas spam.
+
+18
+00:01:02.052 --> 00:01:06.874 line:86% position:50% align:center
+Le non supervisé : aucune réponse. Le modèle cherche seul des structures,
+
+19
+00:01:06.874 --> 00:01:10.044 line:86% position:50% align:center
+comme des groupes de clients qui se ressemblent.
+
+20
+00:01:10.324 --> 00:01:14.539 line:86% position:50% align:center
+Et le renforcement : un agent essaie des actions et reçoit des récompenses.
+
+21
+00:01:14.539 --> 00:01:19.204 line:86% position:50% align:center
+C'est comme ça que des programmes ont appris à jouer au go mieux que les champions.
+
+22
+00:01:20.184 --> 00:01:22.056 line:86% position:50% align:center
+À retenir.
+
+23
+00:01:22.336 --> 00:01:26.008 line:86% position:50% align:center
+L'entraînement ajuste les paramètres pour réduire l'erreur.
+
+24
+00:01:26.288 --> 00:01:30.152 line:86% position:50% align:center
+L'inférence utilise le modèle figé sur de nouvelles données.
+
+25
+00:01:30.432 --> 00:01:34.551 line:86% position:50% align:center
+Et il y a trois façons d'apprendre : supervisé, non supervisé,
+
+26
+00:01:34.551 --> 00:01:35.880 line:86% position:50% align:center
+et par renforcement.
+
+27
+00:01:36.860 --> 00:01:40.964 line:86% position:50% align:center
+À toi de jouer : associe chaque notion à sa définition.

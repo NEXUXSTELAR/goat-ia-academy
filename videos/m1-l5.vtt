@@ -1,0 +1,121 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:04.841 line:86% position:50% align:center
+Comment une IA comme Claude écrit-elle ses réponses ? Tu vas voir,
+
+2
+00:00:04.841 --> 00:00:07.340 line:86% position:50% align:center
+c'est à la fois simple et vertigineux.
+
+3
+00:00:08.320 --> 00:00:10.864 line:86% position:50% align:center
+Tout part d'un modèle de fondation.
+
+4
+00:00:11.144 --> 00:00:15.572 line:86% position:50% align:center
+Un très grand modèle, pré-entraîné sur d'énormes quantités de textes,
+
+5
+00:00:15.572 --> 00:00:16.856 line:86% position:50% align:center
+d'images et de code.
+
+6
+00:00:17.136 --> 00:00:19.536 line:86% position:50% align:center
+Il n'est spécialisé dans rien,
+
+7
+00:00:19.816 --> 00:00:23.433 line:86% position:50% align:center
+et on peut l'adapter à des centaines de tâches. Un LLM,
+
+8
+00:00:23.433 --> 00:00:26.392 line:86% position:50% align:center
+c'est un modèle de fondation pour le langage.
+
+9
+00:00:27.372 --> 00:00:31.164 line:86% position:50% align:center
+Le texte est découpé en petits morceaux : des tokens.
+
+10
+00:00:31.444 --> 00:00:32.404 line:86% position:50% align:center
+À chaque étape,
+
+11
+00:00:32.404 --> 00:00:37.012 line:86% position:50% align:center
+le modèle calcule la probabilité de chaque token possible pour la suite.
+
+12
+00:00:37.292 --> 00:00:41.551 line:86% position:50% align:center
+Il en choisit un, l'ajoute, et recommence. Une réponse entière,
+
+13
+00:00:41.551 --> 00:00:44.797 line:86% position:50% align:center
+ce sont des centaines de prédictions enchaînées.
+
+14
+00:00:44.797 --> 00:00:48.380 line:86% position:50% align:center
+La température règle la part de hasard dans ce choix.
+
+15
+00:00:49.360 --> 00:00:52.672 line:86% position:50% align:center
+Mais attention : probable ne veut pas dire vrai.
+
+16
+00:00:52.952 --> 00:00:57.084 line:86% position:50% align:center
+Le modèle peut halluciner, c'est-à-dire inventer une réponse fausse,
+
+17
+00:00:57.084 --> 00:00:58.664 line:86% position:50% align:center
+avec beaucoup d'assurance.
+
+18
+00:00:58.944 --> 00:01:02.280 line:86% position:50% align:center
+Ses connaissances s'arrêtent à une date de coupure.
+
+19
+00:01:02.560 --> 00:01:05.176 line:86% position:50% align:center
+Et il hérite des biais de ses données.
+
+20
+00:01:06.156 --> 00:01:09.194 line:86% position:50% align:center
+Pour l'adapter à ton besoin, il y a quatre marches,
+
+21
+00:01:09.194 --> 00:01:11.220 line:86% position:50% align:center
+de la moins chère à la plus chère.
+
+22
+00:01:11.500 --> 00:01:14.668 line:86% position:50% align:center
+Le prompt : bien formuler ta demande.
+
+23
+00:01:14.948 --> 00:01:19.004 line:86% position:50% align:center
+Le RAG : lui donner tes documents au moment de la question.
+
+24
+00:01:19.284 --> 00:01:23.148 line:86% position:50% align:center
+Le fine-tuning : le ré-entraîner un peu sur tes exemples.
+
+25
+00:01:23.428 --> 00:01:26.764 line:86% position:50% align:center
+Et le pré-entraînement complet, réservé aux géants.
+
+26
+00:01:27.744 --> 00:01:29.616 line:86% position:50% align:center
+À retenir.
+
+27
+00:01:29.896 --> 00:01:33.496 line:86% position:50% align:center
+Un modèle de fondation est généraliste et adaptable.
+
+28
+00:01:33.776 --> 00:01:37.568 line:86% position:50% align:center
+Un LLM prédit le token suivant, encore et encore.
+
+29
+00:01:37.848 --> 00:01:43.200 line:86% position:50% align:center
+Et pour l'adapter : d'abord le prompt, puis le RAG, puis le fine-tuning.
+
+30
+00:01:44.180 --> 00:01:48.932 line:86% position:50% align:center
+Dernière ligne droite : l'exercice et le quiz, et le module un est à toi.

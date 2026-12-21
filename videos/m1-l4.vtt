@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:05.372 line:86% position:50% align:center
+Face à n'importe quel problème d'IA, une seule question suffit pour t'orienter.
+
+2
+00:00:06.352 --> 00:00:08.584 line:86% position:50% align:center
+Quelle forme a la réponse ?
+
+3
+00:00:08.864 --> 00:00:10.736 line:86% position:50% align:center
+Une catégorie ?
+
+4
+00:00:11.016 --> 00:00:12.888 line:86% position:50% align:center
+Un nombre ?
+
+5
+00:00:13.168 --> 00:00:15.040 line:86% position:50% align:center
+Ou des groupes ?
+
+6
+00:00:16.020 --> 00:00:17.892 line:86% position:50% align:center
+Regarde.
+
+7
+00:00:18.172 --> 00:00:21.993 line:86% position:50% align:center
+Si c'est une catégorie, spam ou pas spam, chat ou chien,
+
+8
+00:00:21.993 --> 00:00:23.836 line:86% position:50% align:center
+c'est de la classification.
+
+9
+00:00:24.116 --> 00:00:29.492 line:86% position:50% align:center
+Si c'est un nombre, un prix, une température, un délai, c'est de la régression.
+
+10
+00:00:29.772 --> 00:00:34.073 line:86% position:50% align:center
+Et si on n'a pas de réponse, mais qu'on veut regrouper ce qui se ressemble,
+
+11
+00:00:34.073 --> 00:00:35.220 line:86% position:50% align:center
+c'est du clustering.
+
+12
+00:00:36.200 --> 00:00:38.888 line:86% position:50% align:center
+Ces tâches vivent dans de grands domaines.
+
+13
+00:00:39.168 --> 00:00:43.368 line:86% position:50% align:center
+La vision : détecter des objets, lire un document scanné.
+
+14
+00:00:43.648 --> 00:00:48.136 line:86% position:50% align:center
+Le langage : analyser un sentiment, traduire, résumer.
+
+15
+00:00:48.416 --> 00:00:53.200 line:86% position:50% align:center
+La parole : transcrire une réunion, ou faire parler une voix de synthèse,
+
+16
+00:00:53.200 --> 00:00:54.248 line:86% position:50% align:center
+comme la mienne.
+
+17
+00:00:54.528 --> 00:00:59.184 line:86% position:50% align:center
+Et la génération : créer du texte, des images, du code.
+
+18
+00:01:00.164 --> 00:01:02.036 line:86% position:50% align:center
+À retenir.
+
+19
+00:01:02.316 --> 00:01:05.628 line:86% position:50% align:center
+Une catégorie, c'est de la classification.
+
+20
+00:01:05.908 --> 00:01:08.500 line:86% position:50% align:center
+Un nombre, de la régression.
+
+21
+00:01:08.780 --> 00:01:11.204 line:86% position:50% align:center
+Des groupes, du clustering.
+
+22
+00:01:12.184 --> 00:01:17.656 line:86% position:50% align:center
+À toi de jouer : six besoins réels t'attendent. À toi de les classer.
